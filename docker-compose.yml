@@ -1,0 +1,12 @@
+services:
+  python-agent:
+    build:
+      context: .
+      target: python-base
+    container_name: cursor-agent-python
+
+  node-agent:
+    build:
+      context: .
+      target: node-base
+    container_name: cursor-agent-node
